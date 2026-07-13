@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-para-banco"
+version = "0.1.0"
+description = "Converte CSVs exportados do Excel em tabelas SQLite preservando nomes e dados."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Daniel" }
+]
+dependencies = []
+
+[project.scripts]
+csv-para-banco = "csv_para_banco.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
